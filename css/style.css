@@ -1,0 +1,44 @@
+:root {
+    --mainColor: #14428d;
+    --mainLightColor: #a6c9e9;
+}
+
+.mainColor {
+    color: var(--mainColor);
+}
+
+.bg-mainColor {
+    background-color: var(--mainColor);
+}
+
+.mainLightColor {
+    color: var(--mainLightColor);
+}
+
+.mixColor {
+    background-image: linear-gradient(to right, var(--mainColor), var(--mainLightColor));
+    background-clip: padding-box;
+    color: transparent;
+}
+
+#loginPage {
+    background-image: url(../images/colorful-background-with-blue-background-that-says-blue_777078-11664.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+form>input {
+    margin-bottom: 20px;
+}
+
+h1 p,
+h1 span {
+    font-size: 60px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 700;
+}
+
+#SignUpLink span,
+#SignInLink span {
+    cursor: pointer;
+}
